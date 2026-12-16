@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kkijus97.github.io/world-true-light-church/sitemap.xml

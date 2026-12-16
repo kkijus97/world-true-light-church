@@ -1,0 +1,1459 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>세계 참빛 교회 · 대한예수교장로회 세계참빛교회 (서울 광진구 중곡동)</title>
+  <meta name="description" content="대한예수교장로회 세계참빛교회입니다. 서울 광진구 용마산로 174 2층. 주일예배 1부 오전 10시 30분, 2부 오후 2시 30분. 금주의 설교와 주보, 교회 소식, 주간 교회 활동, 예배 안내, 오시는 길을 안내합니다." />
+  <meta name="keywords" content="세계참빛교회, 세계 참빛 교회, 광진구 교회, 중곡동 교회, 대한예수교장로회, 양혜연 목사, 주일예배" />
+  <meta name="author" content="대한예수교장로회 세계참빛교회" />
+  <meta name="theme-color" content="#11151b" />
+  <link rel="canonical" href="https://kkijus97.github.io/world-true-light-church/" />
+  <link rel="icon" href="logo-header.png" />
+  <link rel="apple-touch-icon" href="logo-header.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="세계 참빛 교회" />
+  <meta property="og:title" content="세계 참빛 교회 · 대한예수교장로회 세계참빛교회" />
+  <meta property="og:description" content="서울 광진구 용마산로 174 2층. 주일예배 1부 오전 10시 30분 · 2부 오후 2시 30분. 금주의 설교와 주보, 교회 소식, 주간 활동을 안내합니다." />
+  <meta property="og:url" content="https://kkijus97.github.io/world-true-light-church/" />
+  <meta property="og:image" content="https://kkijus97.github.io/world-true-light-church/hero-church.jpg" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Church",
+    "name": "대한예수교장로회 세계참빛교회",
+    "alternateName": "세계 참빛 교회",
+    "url": "https://kkijus97.github.io/world-true-light-church/",
+    "image": "https://kkijus97.github.io/world-true-light-church/hero-church.jpg",
+    "logo": "https://kkijus97.github.io/world-true-light-church/logo-header.png",
+    "telephone": "+82-2-453-2764",
+    "foundingDate": "2005-11-27",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "용마산로 174 SK아파트상가 2층 201호",
+      "addressLocality": "광진구",
+      "addressRegion": "서울특별시",
+      "postalCode": "04938",
+      "addressCountry": "KR"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 37.568866, "longitude": 127.086495 }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --surface: #ffffff;
+      --surface-muted: #f0eee9;
+      --text: #141920;
+      --text-muted: #5d6673;
+      --border: #e4e1da;
+      --header-bg: #11151b;
+      --header-text: #f5f5f5;
+      --accent: #c59638;
+      --accent-dark: #9f7520;
+      --accent-soft: rgba(197, 150, 56, 0.12);
+      --navy: #192230;
+      --shadow: 0 12px 32px rgba(17, 21, 27, 0.08);
+      --radius: 16px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1318;
+        --surface: #171d26;
+        --surface-muted: #202834;
+        --text: #f1efe9;
+        --text-muted: #98a2b3;
+        --border: #27303d;
+        --header-bg: #0b0e12;
+        --header-text: #f1efe9;
+        --accent: #dfb254;
+        --accent-dark: #dfb254;
+        --accent-soft: rgba(223, 178, 84, 0.14);
+        --navy: #1d2736;
+        --shadow: 0 14px 36px rgba(0, 0, 0, 0.36);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: calc(40px + env(safe-area-inset-bottom));
+    }
+
+    .serif {
+      font-family: "Hahmlet", Georgia, serif;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Notice strip */
+    .draft-bar {
+      background: var(--accent-soft);
+      color: var(--text);
+      font-size: 12.5px;
+      text-align: center;
+      padding: 7px 14px;
+      border-bottom: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+    }
+
+    .draft-bar strong {
+      color: var(--accent-dark);
+    }
+
+    /* Dark Modern Header (inspired by reference) */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--header-bg);
+      color: var(--header-text);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 62px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--header-text);
+      font-weight: 700;
+      font-size: 16.5px;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #d7a645 0%, #9f7520 100%);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      min-width: 0;
+    }
+
+    .nav-links::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-links button {
+      background: transparent;
+      border: none;
+      color: rgba(255, 255, 255, 0.72);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 500;
+      padding: 7px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+
+    .nav-links button:hover,
+    .nav-links button.active {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    /* Hero + 3-card Overlap (inspired by reference) */
+    .hero-wrap {
+      position: relative;
+      background:
+        linear-gradient(180deg, rgba(17, 21, 27, 0.22) 0%, rgba(17, 21, 27, 0.38) 100%),
+        url('hero-church.jpg') center 35% / cover no-repeat;
+      color: #ffffff;
+      padding: 66px 0 104px;
+      overflow: hidden;
+    }
+
+    .hero-glow {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 75% 22%, rgba(223, 178, 84, 0.25), transparent 48%),
+        radial-gradient(circle at 20% 80%, rgba(114, 155, 204, 0.18), transparent 45%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    .hero-verse-box {
+      display: inline-block;
+      background: rgba(17, 21, 27, 0.42);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+      padding: 22px 28px;
+      border-radius: 18px;
+    }
+
+    .hero-eyebrow {
+      font-size: 11.5px;
+      letter-spacing: 0.14em;
+      color: #f0cb78;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .hero-title {
+      font-size: clamp(24px, 4.4vw, 38px);
+      line-height: 1.32;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .hero-ref {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .overlap-section {
+      position: relative;
+      margin-top: -60px;
+      z-index: 10;
+      padding-bottom: 24px;
+    }
+
+    .overlap-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 720px) {
+      .overlap-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .feature-card {
+      position: relative;
+      border-radius: 18px;
+      padding: 28px 24px;
+      color: #ffffff;
+      min-height: 196px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: transform 0.18s ease;
+      overflow: hidden;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .feature-card.c1 {
+      background: linear-gradient(145deg, #25303f 0%, #161d27 100%);
+    }
+
+    .feature-card.c2 {
+      background: linear-gradient(145deg, #625347 0%, #3d332c 100%);
+    }
+
+    .feature-card.c3 {
+      background: linear-gradient(145deg, #2f5a4f 0%, #1c3831 100%);
+    }
+
+    .feature-kicker {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #f0cb78;
+      margin-bottom: 6px;
+    }
+
+    .feature-card h3 {
+      font-size: 19px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      line-height: 1.35;
+    }
+
+    .feature-card p {
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    /* Sections */
+    section.block {
+      padding: 34px 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .section-eyebrow {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--accent-dark);
+      margin-bottom: 3px;
+    }
+
+    .section-title {
+      font-size: clamp(20px, 2.8vw, 24px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    /* Sermon + News + Bulletin 2-col */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 760px) {
+      .split-grid {
+        grid-template-columns: 1.15fr 1fr;
+      }
+    }
+
+    .sermon-card {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .sermon-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: #f0cb78;
+    }
+
+    .sermon-title {
+      font-size: 22px;
+      font-weight: 700;
+      margin-top: 6px;
+      line-height: 1.35;
+    }
+
+    .sermon-meta {
+      display: grid;
+      gap: 6px;
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.8);
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    /* List rows (News & Bulletin) */
+    .list-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+
+    .tab-btn {
+      border: none;
+      background: transparent;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+
+    .tab-btn.active {
+      color: var(--text);
+      background: var(--surface-muted);
+    }
+
+    .news-list {
+      list-style: none;
+    }
+
+    .news-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 4px;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .news-item:last-child {
+      border-bottom: none;
+    }
+
+    .news-item:hover .news-title {
+      color: var(--accent-dark);
+    }
+
+    .news-title {
+      font-weight: 500;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .news-date {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    /* Weekly Activities Album */
+    .filter-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .filter-pills {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      min-width: 0;
+    }
+
+    .filter-pills::-webkit-scrollbar {
+      display: none;
+    }
+
+    .pill {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .pill.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      border: none;
+      background: #dfb254;
+      color: #141920;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 11px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .activity-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 680px) {
+      .activity-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .activity-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: transform 0.16s ease;
+    }
+
+    .activity-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .activity-thumb {
+      height: 156px;
+      padding: 14px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+    }
+
+    .activity-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.92);
+      color: #141920;
+    }
+
+    .activity-body {
+      padding: 16px 18px 18px;
+    }
+
+    .activity-date {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+    }
+
+    .activity-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      line-height: 1.4;
+    }
+
+    .activity-excerpt {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    /* Worship + Location */
+    .worship-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 680px) {
+      .worship-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .worship-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+    }
+
+    .worship-name {
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .worship-place {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .worship-time {
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--accent-dark);
+      white-space: nowrap;
+    }
+
+    .info-row {
+      display: flex;
+      gap: 12px;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+
+    .info-row:last-child {
+      border-bottom: none;
+    }
+
+    .info-label {
+      width: 78px;
+      flex-shrink: 0;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    footer {
+      margin-top: 28px;
+      padding: 24px 0 12px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .page-view {
+      display: none;
+    }
+
+    .page-view.active {
+      display: block;
+    }
+
+    .subpage-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 24px 0 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .detail-page-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .prayer-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .prayer-item {
+      display: flex;
+      gap: 10px;
+      font-size: 14px;
+      line-height: 1.65;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--surface-muted);
+    }
+
+    .prayer-dot {
+      color: var(--accent-dark);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .focus-card {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .focus-item {
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 14.5px;
+      line-height: 1.55;
+    }
+
+    .focus-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .mission-box {
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(10, 14, 20, 0.6);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      width: 100%;
+      max-width: 500px;
+      max-height: 85vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.25);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .modal-close {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-muted);
+      color: var(--text);
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      font-family: inherit;
+      font-size: 14px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .form-group textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+  </style>
+</head>
+<body>
+  <div class="draft-bar">
+    <strong>대한예수교장로회 세계참빛교회</strong> · 창립일 2005년 11월 27일 · 예수생명 · 예수능력 · 예수치유 · 예수증인
+  </div>
+
+  <header>
+    <div class="container nav-inner">
+      <a href="#top" class="brand" onclick="showPage('home'); return false;" aria-label="대한예수교장로회 세계참빛교회">
+        <img src="logo-header.png" alt="대한예수교장로회 세계참빛교회" style="height: 44px; width: auto; display: block;" />
+      </a>
+      <nav class="nav-links" aria-label="메뉴">
+        <button onclick="jumpTo('sermon', this)">말씀·소식</button>
+        <button onclick="jumpTo('prayer', this)">기도·선교</button>
+        <button id="navActivitiesBtn" onclick="showPage('activities', this)">교회활동</button>
+        <button onclick="jumpTo('worship', this)">예배안내</button>
+        <button onclick="jumpTo('location', this)">오시는길</button>
+      </nav>
+    </div>
+  </header>
+
+  <div id="homeView" class="page-view active">
+  <div id="top" class="hero-wrap">
+    <div class="hero-glow"></div>
+    <div class="container hero-content">
+      <div class="hero-verse-box">
+        <div class="hero-eyebrow">2026 제 1, 2, 3 RUTC 영원응답의 하나님 나라의 망대</div>
+        <h1 class="serif hero-title">사랑하는 자여 네 영혼이 잘됨 같이<br />네가 범사에 잘되고 강건하기를 내가 간구하노라</h1>
+        <div class="hero-ref">요한3서 1장 2절 · WORLD TRUE LIGHT CHURCH</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container overlap-section">
+    <div class="overlap-grid">
+      <div class="feature-card c1" onclick="openArchiveModal('sermon')">
+        <div class="feature-kicker">WORSHIP &amp; SERMON</div>
+        <h3>금주의 말씀과 주보</h3>
+        <p>누르면 이번 주 설교·주보와 지난 주 목록을 한 번에 볼 수 있어요.</p>
+      </div>
+      <div class="feature-card c2" onclick="jumpTo('worship')">
+        <div class="feature-kicker">WORSHIP TIME</div>
+        <h3>예배 시간 · 새가족 안내</h3>
+        <p>처음 오시는 분도 편안하게 예배드릴 수 있도록 안내해 드립니다.</p>
+      </div>
+      <div class="feature-card c3" onclick="showPage('activities')">
+        <div class="feature-kicker">WEEKLY ALBUM</div>
+        <h3>주간 교회 활동 페이지</h3>
+        <p>누르면 매주 올라오는 교회 활동 전체 페이지로 이동합니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <section id="sermon" class="block">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">Sermon &amp; News</div>
+          <h2 class="section-title">금주의 설교 · 교회 소식</h2>
+        </div>
+      </div>
+      <div class="split-grid">
+        <div class="sermon-card" style="cursor: pointer;" onclick="openArchiveModal('sermon', 0)">
+          <div>
+            <div class="sermon-label">2026.12.13 둘째주 · 눌러서 주보·말씀 전체 보기</div>
+            <div class="sermon-title serif">1부 부르신 그대로.<br /><span style="font-size: 16px; font-weight: 500; opacity: 0.85;">2부 24 망대 세우는 사람들.</span></div>
+          </div>
+          <div class="sermon-meta">
+            <div><strong>1부</strong> · 고전 7:17-24 (양혜연 목사 · 오전 10:30)</div>
+            <div><strong>2부</strong> · 사 62:6-12 (류광수 목사 · 오후 2:30)</div>
+            <div><strong>주제</strong> · 요한복음 4:24 · [우상을 깨뜨림과 성전을 위한 말씀 선포]</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="list-tabs">
+            <button class="tab-btn active" onclick="switchBoard('news', this)">주보 · 교회 소식</button>
+            <button class="tab-btn" onclick="switchBoard('bulletin', this)">주보 아카이브</button>
+          </div>
+          <ul class="news-list" id="boardList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="prayer" class="block">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">Prayer &amp; Mission</div>
+          <h2 class="section-title">기도제목 · 후원 선교지</h2>
+        </div>
+      </div>
+
+      <div class="split-grid" style="margin-bottom: 18px;">
+        <div class="focus-card">
+          <div class="sermon-label" style="margin-bottom: 10px;">정시 집중 기도제목</div>
+          <div class="focus-item">☞ 1천만, 40만, 20만, 300, 30 지교회 (일본, 티벳, 파나마, 파키스탄 선교)</div>
+          <div class="focus-item">☞ 류광수 목사님과 양혜연 목사님의 5력과 사역을 위해!</div>
+          <div class="focus-item">☞ RUTC 및 건축을 통해 지역 문화를 바꾸는 역사가 있게 하옵소서!</div>
+        </div>
+
+        <div class="card">
+          <div class="section-eyebrow" style="margin-bottom: 4px;">Mission</div>
+          <h3 style="font-size: 17px; margin-bottom: 10px;">후원 기관 및 선교지</h3>
+          <div class="mission-box" style="margin-top: 0;">
+            <strong>미국 권옥선 · David Pierson 선교사</strong><br />
+            기도제목 (행 19:8-10) — 미주 5000대학 순회 캠프로 미국 복음화
+          </div>
+          <div class="mission-box">
+            <strong>일본 요코하마 임마누엘교회 박제근 선교사</strong><br />
+            가정과 사역에 성령충만을 주셔서 일본 복음화와 세계 복음화가 이뤄지게 하옵소서.
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
+          <h3 style="font-size: 17px;">교회 기도제목</h3>
+          <span style="font-size: 12.5px; color: var(--text-muted);">2026.12.13 주보 기준</span>
+        </div>
+        <ul class="prayer-list">
+          <li class="prayer-item"><span class="prayer-dot">•</span><span>전 성도가 복음으로 Oneness되어 오늘의 전도, 오늘의 말씀, 오늘의 기도를 누리는 전도자의 삶 되게 하시고, 20가지 성경적 전도 방법이 삶과 현장에 성취되게 하옵소서.</span></li>
+          <li class="prayer-item"><span class="prayer-dot">•</span><span>류광수 목사님과 양혜연 목사님에게 성령충만과 5력(영력, 지력, 체력, 경제력, 인력)을 더하여 주사 전도 제자를 세울 수 있도록 전도의 문을 열어주옵소서.</span></li>
+          <li class="prayer-item"><span class="prayer-dot">•</span><span>전도 제자가 세워져 개인(30개)과 가정, 교회와 지역(300개), 민족(40만)과 세계(1천만)를 살리게 하옵소서.</span></li>
+          <li class="prayer-item"><span class="prayer-dot">•</span><span>현장에서 전도 운동을 지속할 시스템이 구축되고 전도 제자와의 만남이 이뤄지게 하옵소서. (행 2:41-42)</span></li>
+          <li class="prayer-item"><span class="prayer-dot">•</span><span>이 지역의 음란, 가난, 종교, 우상, 흑암이 무너지게 하옵소서.</span></li>
+          <li class="prayer-item"><span class="prayer-dot">•</span><span>요셉, 다윗, 사무엘, 다니엘, 엘리사, 디모데, 바울과 같은 렘넌트를 키울 수 있게 하옵소서.</span></li>
+          <li class="prayer-item"><span class="prayer-dot">•</span><span>세빛 비전스쿨, 세빛 돌봄교실을 통해 전도와 선교가 될 수 있도록 성령으로 인도하여 주옵소서.</span></li>
+          <li class="prayer-item"><span class="prayer-dot">•</span><span>99% 밭인 불신자를 전도할 수 있게 전도의 문을 열어주소서.</span></li>
+          <li class="prayer-item"><span class="prayer-dot">•</span><span>본부 RUTC와 지역 RUTC, 교회 건축(학 2:6-9)을 통해 시대와 지역의 문화를 바꾸는 역사를 보게 하옵소서.</span></li>
+          <li class="prayer-item"><span class="prayer-dot">•</span><span>북한 민족교회에 신사참배 죄악과 주체사상 악의 영이 떠나가게 하옵소서. 2천4백만 흑암에 눌린 백성과 24만 핍박받는 지하 성도와 2만4천 명의 탈북자 현장에 하나님 나라가 회복되어 24만 전도 제자들이 일어나게 하시고 북한을 살릴 24시 기도조가 세워지게 하옵소서.</span></li>
+          <li class="prayer-item"><span class="prayer-dot">•</span><span>일본 요코하마 임마누엘교회 박제근 선교사님과 그 가정에 성령충만 주셔서 일본 복음화와 세계 복음화가 이뤄지게 하옵소서. 선교사 10명을 파송할 만큼 전 성도가 5력을 얻게 하옵소서.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="activities" class="block">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">Weekly Life</div>
+          <h2 class="section-title">주간 교회 활동</h2>
+        </div>
+        <button class="btn-outline" onclick="showPage('activities')">활동 페이지 전체 보기 →</button>
+      </div>
+
+      <div class="activity-grid" id="homeActivityGrid"></div>
+    </section>
+
+    <section id="worship" class="block">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">Worship</div>
+          <h2 class="section-title">예배 안내</h2>
+        </div>
+      </div>
+      <div class="worship-grid">
+        <div class="worship-item">
+          <div>
+            <div class="worship-name">주일예배 1부</div>
+            <div class="worship-place">주일 오전 예배</div>
+          </div>
+          <div class="worship-time">오전 10시 30분</div>
+        </div>
+        <div class="worship-item">
+          <div>
+            <div class="worship-name">주일예배 2부</div>
+            <div class="worship-place">위성 예배</div>
+          </div>
+          <div class="worship-time">오후 2시 30분</div>
+        </div>
+        <div class="worship-item">
+          <div>
+            <div class="worship-name">수요예배</div>
+            <div class="worship-place">매주 수요일</div>
+          </div>
+          <div class="worship-time">오후 7시 30분</div>
+        </div>
+        <div class="worship-item">
+          <div>
+            <div class="worship-name">금요예배</div>
+            <div class="worship-place">매주 금요일</div>
+          </div>
+          <div class="worship-time">오후 8시</div>
+        </div>
+        <div class="worship-item">
+          <div>
+            <div class="worship-name">새벽예배</div>
+            <div class="worship-place">매일 새벽</div>
+          </div>
+          <div class="worship-time">오전 5시</div>
+        </div>
+        <div class="worship-item">
+          <div>
+            <div class="worship-name">유초등부 · 중고등부</div>
+            <div class="worship-place">다음세대 주일예배</div>
+          </div>
+          <div class="worship-time">주일 오전 9시</div>
+        </div>
+        <div class="worship-item">
+          <div>
+            <div class="worship-name">태영아부 · 대학청년</div>
+            <div class="worship-place">다음세대 · 청년 주일예배</div>
+          </div>
+          <div class="worship-time">주일 오후 2시 30분</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="location" class="block">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">Visit &amp; Offering</div>
+          <h2 class="section-title">오시는 길 · 안내</h2>
+        </div>
+      </div>
+      <div class="split-grid">
+        <div class="card">
+          <div class="info-row">
+            <div class="info-label">교회명</div>
+            <div>세계 참빛 교회</div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">담임목사</div>
+            <div>양혜연 목사</div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">주소</div>
+            <div>서울시 광진구 용마산로 174 SK아파트상가 2층 201호 (중곡동 292번지, 우 04938)</div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">지도</div>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+              <a href="https://kko.to/yV3eUvOdvn" style="color: var(--accent-dark); font-weight: 700; text-decoration: none;">카카오맵으로 열기 →</a>
+              <a href="https://maps.google.com/?cid=4973795049300279329&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" style="color: var(--text-muted); font-weight: 600; text-decoration: none;">구글지도 →</a>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">연락처</div>
+            <div>
+              <div>교회 · <a href="tel:02-453-2764" style="color: var(--text); text-decoration: none; font-weight: 600;">02-453-2764</a></div>
+              <div style="margin-top: 2px;">담임목사 · <a href="tel:010-4773-2764" style="color: var(--text); text-decoration: none; font-weight: 600;">010-4773-2764</a></div>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">온라인 헌금</div>
+            <div>
+              <div>헌금 · 하나은행 <strong>182-910004-33905</strong></div>
+              <div style="margin-top: 4px;">성전건축헌금 · 하나은행 <strong>182-910004-34505</strong></div>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="padding: 12px; overflow: hidden;">
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=127.08095%2C37.56540%2C127.09205%2C37.57240&amp;layer=mapnik&amp;marker=37.568866%2C127.086495"
+            style="width:100%;height:240px;border:0;border-radius:10px;"
+            title="세계 참빛 교회 위치"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div style="padding: 10px 6px 2px; font-size: 13px; color: var(--text-muted);">
+            서울 광진구 용마산로 174 2층 (중곡동) · 지도를 움직이려면 한 번 눌러 주세요
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; padding: 6px 6px 2px;">
+            <a class="btn-outline" href="https://kko.to/yV3eUvOdvn" target="_blank" rel="noopener" style="text-decoration: none;">카카오맵</a>
+            <a class="btn-outline" href="https://map.naver.com/p/search/%EC%84%B8%EA%B3%84%EC%B0%B8%EB%B9%9B%EA%B5%90%ED%9A%8C" target="_blank" rel="noopener" style="text-decoration: none;">네이버지도</a>
+            <a class="btn-outline" href="https://maps.google.com/?cid=4973795049300279329" target="_blank" rel="noopener" style="text-decoration: none;">구글지도</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© 2026 세계 참빛 교회 · World True Light Church</div>
+      <div style="text-align: right;">서울 광진구 용마산로 174 SK아파트상가 2층 201호 · <a href="tel:02-453-2764" style="color: var(--accent-dark); text-decoration: none; font-weight: 700;">02-453-2764</a></div>
+    </footer>
+  </main>
+  </div>
+
+  <div id="activitiesView" class="page-view">
+    <main class="container">
+      <div class="subpage-bar">
+        <button class="back-btn" onclick="showPage('home')">← 홈으로</button>
+        <span style="font-size: 12.5px; color: var(--text-muted);">주일마다 새 활동이 올라갑니다</span>
+      </div>
+
+      <div class="section-head" style="margin-bottom: 14px;">
+        <div>
+          <div class="section-eyebrow">Weekly Life</div>
+          <h1 class="section-title" style="font-size: 26px;">주간 교회 활동</h1>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <div class="filter-pills">
+          <button class="pill active" onclick="filterPosts('all', this)">전체</button>
+          <button class="pill" onclick="filterPosts('예배·모임', this)">예배·모임</button>
+          <button class="pill" onclick="filterPosts('봉사·나눔', this)">봉사·나눔</button>
+          <button class="pill" onclick="filterPosts('다음세대', this)">다음세대</button>
+        </div>
+      </div>
+
+      <div class="activity-grid" id="activityGrid"></div>
+    </main>
+  </div>
+
+  <div id="activityDetailView" class="page-view">
+    <main class="container">
+      <div class="subpage-bar">
+        <button class="back-btn" onclick="showPage('activities')">← 활동 목록으로</button>
+        <button class="back-btn" onclick="showPage('home')">홈</button>
+      </div>
+      <article class="detail-page-card">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px;">
+          <span class="activity-tag" id="detailTag" style="border: 1px solid var(--border);"></span>
+          <span class="activity-date" id="detailDate" style="margin: 0;"></span>
+        </div>
+        <h1 id="detailTitle" style="font-size: 22px; line-height: 1.35; margin-bottom: 16px;"></h1>
+        <div id="detailVisual" style="height: 200px; border-radius: 14px; margin-bottom: 18px;"></div>
+        <p id="detailBody" style="font-size: 15px; line-height: 1.75; white-space: pre-line;"></p>
+      </article>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="archiveModal" onclick="closeOnBackdrop(event, 'archiveModal')">
+    <div class="modal" style="max-width: 580px;">
+      <div class="modal-head">
+        <div style="display: flex; gap: 6px;">
+          <button class="tab-btn active" id="archTabSermon" onclick="switchArchiveTab('sermon')">주일 말씀</button>
+          <button class="tab-btn" id="archTabBulletin" onclick="switchArchiveTab('bulletin')">주보 보기</button>
+        </div>
+        <button class="modal-close" onclick="closeModal('archiveModal')" aria-label="닫기">×</button>
+      </div>
+      <div id="archiveCurrent" style="background: var(--surface-muted); border: 1px solid var(--border); border-radius: 14px; padding: 18px; margin-bottom: 18px;"></div>
+      <div style="font-size: 13px; font-weight: 700; color: var(--text-muted); margin-bottom: 8px;" id="archiveListTitle">이전 주 목록</div>
+      <ul class="news-list" id="archiveList"></ul>
+    </div>
+  </div>
+
+  <script>
+    const SERMONS = [
+      {
+        title: "1부: 부르신 그대로. / 2부: 24 망대 세우는 사람들.",
+        verse: "1부 고전 7:17-24 · 2부 사 62:6-12",
+        date: "2026.12.13 (둘째주)",
+        preacher: "1부 양혜연 목사 · 2부 류광수 목사",
+        summary: "주제 성구: 하나님은 영이시니 예배하는 자가 영과 진리로 예배할지니라 (요 4:24)\n선포 말씀: [우상을 깨뜨림과 성전을 위한 말씀 선포] (민 33:52-53 / 스 5:17)"
+      },
+      {
+        title: "기다림 속에서 피어나는 소망",
+        verse: "이사야 40장 28~31절",
+        date: "2026.12.06 (첫째주)",
+        preacher: "양혜연 담임목사",
+        summary: "대강절 첫 주일을 맞아, 주님을 기다리는 성도에게 주시는 새 힘에 대해 묵상합니다."
+      },
+      {
+        title: "감사로 여는 삶의 문",
+        verse: "시편 100편 1~5절",
+        date: "2026.11.29 (주일)",
+        preacher: "양혜연 담임목사",
+        summary: "일상의 작은 은혜를 기억하며 감사의 고백을 회복하는 주일 말씀입니다."
+      }
+    ];
+
+    const BULLETINS = [
+      {
+        title: "2026년 12월 13일 (둘째주) 주보",
+        date: "26.12.13",
+        order: "1부(10:30): 찬송 374·380·384장 / 교독문 79번 / 대표기도 박태경 집사 / 다윗찬양대(소명) / 고전 7:17-24\n2부(14:30): 찬송 28·433·310장·렘넌트여 일어나라 / 교독문 26번 / 대표기도 정재희 권사 / 원네스 찬양대 / 사 62:6-12",
+        notices: "• 전도자의 사명 계획표를 작성하여 삶이 캠프가 되는 언약의 여정이 되시기 바랍니다.\n• 5분동안 오늘 강단 말씀 붙잡고 3오늘 적으시고 깊은 묵상기도 하십니다.\n• 묵상 기도 후 각 구역별(남전도, 여전도, 1·2·3·청년 등) 강단(설교) 포럼 및 점심 식사\n• 중대원 및 구역공과: 오후 1시 10분 / 2부 예배: 오후 2시 30분\n• 다음 주 대표기도: 류병서 집사"
+      },
+      {
+        title: "2026년 12월 6일 (첫째주) 주보",
+        date: "26.12.06",
+        order: "찬양 · 대표기도 · 성경봉독(사 40:28~31) · 말씀 · 성찬 · 축도",
+        notices: "1. 이웃 사랑 겨울 나눔 봉사\n2. 주일학교 성탄 발표회 연습 시작"
+      },
+      {
+        title: "2026년 11월 29일 주일 주보",
+        date: "26.11.29",
+        order: "찬양 · 대표기도 · 성경봉독(시 100:1~5) · 말씀 · 축도",
+        notices: "1. 새가족 환영 모임\n2. 12월 예배 봉사자 안내"
+      }
+    ];
+
+    const BOARDS = {
+      news: [
+        { title: "전도자의 사명 계획표 작성 및 언약의 여정", date: "교회소식" },
+        { title: "묵상기도 후 구역별 강단(설교) 포럼 · 점심 식사", date: "매주 주일" },
+        { title: "중대원 및 구역공과 오후 1시 10분 · 2부 예배 2시 30분", date: "26.12.13" },
+        { title: "다음 주 대표기도: 류병서 집사", date: "26.12.20" }
+      ],
+      bulletin: BULLETINS.map(b => ({ title: b.title, date: b.date }))
+    };
+
+    const INITIAL_POSTS = [
+      {
+        id: "p1",
+        category: "예배·모임",
+        date: "2026.12.13",
+        title: "대강절 둘째 주일 온 세대 예배",
+        excerpt: "말씀을 나누고 예배 후 따뜻한 차와 교제를 나눈 은혜로운 주일",
+        body: "대강절 둘째 주일을 맞아 온 성도가 함께 모여 예배드렸습니다.\n\n예배 후에는 소그룹별로 모여 한 주간 기도제목을 나누는 따뜻한 교제 시간을 가졌습니다.",
+        gradient: "linear-gradient(135deg, #253447 0%, #4b617d 100%)"
+      },
+      {
+        id: "p2",
+        category: "봉사·나눔",
+        date: "2026.12.06",
+        title: "이웃과 함께하는 따뜻한 겨울 나눔",
+        excerpt: "지역 이웃들과 작은 섬김과 마음을 나눈 토요일 오전",
+        body: "성도님들이 정성껏 준비한 겨울나기 꾸러미를 이웃 가정에 전달했습니다.\n\n작은 손길이지만 따뜻한 빛이 전해지기를 함께 기도했습니다.",
+        gradient: "linear-gradient(135deg, #8c6a2b 0%, #c89b3c 100%)"
+      },
+      {
+        id: "p3",
+        category: "다음세대",
+        date: "2026.11.29",
+        title: "주일학교 성탄 발표회 연습",
+        excerpt: "아이들의 찬양과 웃음 소리가 본당을 가득 채운 시간",
+        body: "다가오는 성탄 주일을 기대하며 주일학교 친구들이 기쁜 마음으로 찬양과 율동을 연습했습니다.",
+        gradient: "linear-gradient(135deg, #2f5a4f 0%, #4e8073 100%)"
+      }
+    ];
+
+    let activeBoard = "news";
+    let currentFilter = "all";
+    let archiveMode = "sermon";
+    let archiveIndex = 0;
+
+    function openArchiveModal(mode = "sermon", idx = 0) {
+      archiveMode = mode;
+      archiveIndex = idx;
+      switchArchiveTab(mode, idx);
+      document.getElementById("archiveModal").classList.add("open");
+    }
+
+    function switchArchiveTab(mode, idx = 0) {
+      archiveMode = mode;
+      archiveIndex = idx;
+      document.getElementById("archTabSermon").classList.toggle("active", mode === "sermon");
+      document.getElementById("archTabBulletin").classList.toggle("active", mode === "bulletin");
+      renderArchive();
+    }
+
+    function renderArchive() {
+      const currentBox = document.getElementById("archiveCurrent");
+      const listEl = document.getElementById("archiveList");
+      const listTitle = document.getElementById("archiveListTitle");
+      const items = archiveMode === "sermon" ? SERMONS : BULLETINS;
+      const item = items[archiveIndex] || items[0];
+
+      if (archiveMode === "sermon") {
+        currentBox.innerHTML = `
+          <div style="font-size: 12px; font-weight: 700; color: var(--accent-dark); margin-bottom: 4px;">${escapeHtml(item.date)} · ${escapeHtml(item.preacher)}</div>
+          <h3 class="serif" style="font-size: 20px; margin-bottom: 6px;">${escapeHtml(item.title)}</h3>
+          <div style="font-size: 13.5px; font-weight: 600; color: var(--text-muted); margin-bottom: 10px;">본문: ${escapeHtml(item.verse)}</div>
+          <p style="font-size: 14px; line-height: 1.6;">${escapeHtml(item.summary)}</p>
+        `;
+        listTitle.textContent = "이전 주 말씀 목록 (눌러서 보기)";
+      } else {
+        currentBox.innerHTML = `
+          <div style="font-size: 12px; font-weight: 700; color: var(--accent-dark); margin-bottom: 4px;">${escapeHtml(item.date)}</div>
+          <h3 style="font-size: 19px; margin-bottom: 10px;">${escapeHtml(item.title)}</h3>
+          <div style="font-size: 13px; font-weight: 700; color: var(--text-muted); margin-bottom: 4px;">예배 순서</div>
+          <p style="font-size: 13.5px; margin-bottom: 10px;">${escapeHtml(item.order)}</p>
+          <div style="font-size: 13px; font-weight: 700; color: var(--text-muted); margin-bottom: 4px;">교회 소식</div>
+          <p style="font-size: 13.5px; white-space: pre-line;">${escapeHtml(item.notices)}</p>
+        `;
+        listTitle.textContent = "이전 주보 목록 (눌러서 보기)";
+      }
+
+      listEl.innerHTML = "";
+      items.forEach((entry, i) => {
+        const li = document.createElement("li");
+        li.className = "news-item";
+        if (i === archiveIndex) li.style.background = "var(--accent-soft)";
+        li.onclick = () => {
+          archiveIndex = i;
+          renderArchive();
+        };
+        li.innerHTML = `
+          <span class="news-title">${i === archiveIndex ? "▶ " : ""}${escapeHtml(entry.title)}</span>
+          <span class="news-date">${escapeHtml(entry.date)}</span>
+        `;
+        listEl.appendChild(li);
+      });
+    }
+
+    function renderBoard() {
+      const list = document.getElementById("boardList");
+      list.innerHTML = "";
+      BOARDS[activeBoard].forEach((item, idx) => {
+        const li = document.createElement("li");
+        li.className = "news-item";
+        if (activeBoard === "bulletin") {
+          li.onclick = () => openArchiveModal("bulletin", idx);
+        }
+        li.innerHTML = `
+          <span class="news-title">${escapeHtml(item.title)}</span>
+          <span class="news-date">${escapeHtml(item.date)}</span>
+        `;
+        list.appendChild(li);
+      });
+    }
+
+    function switchBoard(type, btn) {
+      activeBoard = type;
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+      renderBoard();
+    }
+
+    function getAllPosts() {
+      return [...INITIAL_POSTS];
+    }
+
+    function createPostCard(post) {
+      const card = document.createElement("article");
+      card.className = "activity-card";
+      card.onclick = () => openDetail(post);
+      card.innerHTML = `
+        <div class="activity-thumb" style="background: ${post.gradient}">
+          <span class="activity-tag">${escapeHtml(post.category)}</span>
+        </div>
+        <div class="activity-body">
+          <div class="activity-date">${escapeHtml(post.date)}</div>
+          <h3 class="activity-title">${escapeHtml(post.title)}</h3>
+          <p class="activity-excerpt">${escapeHtml(post.excerpt)}</p>
+        </div>
+      `;
+      return card;
+    }
+
+    function renderPosts() {
+      const homeGrid = document.getElementById("homeActivityGrid");
+      if (homeGrid) {
+        homeGrid.innerHTML = "";
+        getAllPosts().slice(0, 3).forEach(post => {
+          homeGrid.appendChild(createPostCard(post));
+        });
+      }
+
+      const grid = document.getElementById("activityGrid");
+      const posts = getAllPosts().filter(p => currentFilter === "all" || p.category === currentFilter);
+      grid.innerHTML = "";
+
+      posts.forEach(post => {
+        grid.appendChild(createPostCard(post));
+      });
+    }
+
+    function filterPosts(cat, btn) {
+      currentFilter = cat;
+      document.querySelectorAll(".pill").forEach(p => p.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+      renderPosts();
+    }
+
+    function showPage(pageName, btn) {
+      document.querySelectorAll(".page-view").forEach(v => v.classList.remove("active"));
+      const map = {
+        home: "homeView",
+        activities: "activitiesView",
+        detail: "activityDetailView"
+      };
+      const target = document.getElementById(map[pageName] || "homeView");
+      if (target) target.classList.add("active");
+
+      document.querySelectorAll(".nav-links button").forEach(b => b.classList.remove("active"));
+      if (btn) {
+        btn.classList.add("active");
+      } else if (pageName === "activities" || pageName === "detail") {
+        const navBtn = document.getElementById("navActivitiesBtn");
+        if (navBtn) navBtn.classList.add("active");
+      }
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+
+    function openDetail(post) {
+      document.getElementById("detailTag").textContent = post.category;
+      document.getElementById("detailDate").textContent = post.date;
+      document.getElementById("detailTitle").textContent = post.title;
+      document.getElementById("detailVisual").style.background = post.gradient;
+      document.getElementById("detailBody").textContent = post.body;
+      showPage("detail");
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove("open");
+    }
+
+    function closeOnBackdrop(e, id) {
+      if (e.target.id === id) closeModal(id);
+    }
+
+    function jumpTo(id, btn) {
+      showPage("home", btn);
+      setTimeout(() => {
+        const el = document.getElementById(id);
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 20);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    renderBoard();
+    renderPosts();
+  </script>
+</body>
+</html>
