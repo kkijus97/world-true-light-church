@@ -8,15 +8,15 @@
   <meta name="keywords" content="세계참빛교회, 세계 참빛 교회, 광진구 교회, 중곡동 교회, 대한예수교장로회, 양혜연 목사, 주일예배" />
   <meta name="author" content="대한예수교장로회 세계참빛교회" />
   <meta name="theme-color" content="#11151b" />
-  <link rel="canonical" href="https://kkijus97.github.io/world-true-light-church/" />
+  <link rel="canonical" href="https://worldchambit.github.io/" />
   <link rel="icon" href="logo-header.png" />
   <link rel="apple-touch-icon" href="logo-header.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="세계 참빛 교회" />
   <meta property="og:title" content="세계 참빛 교회 · 대한예수교장로회 세계참빛교회" />
   <meta property="og:description" content="서울 광진구 용마산로 174 2층. 주일예배 1부 오전 10시 30분 · 2부 오후 2시 30분. 금주의 설교와 주보, 교회 소식, 주간 활동을 안내합니다." />
-  <meta property="og:url" content="https://kkijus97.github.io/world-true-light-church/" />
-  <meta property="og:image" content="https://kkijus97.github.io/world-true-light-church/hero-church.jpg" />
+  <meta property="og:url" content="https://worldchambit.github.io/" />
+  <meta property="og:image" content="https://worldchambit.github.io/hero-church.jpg" />
   <meta property="og:locale" content="ko_KR" />
   <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json">
@@ -25,9 +25,9 @@
     "@type": "Church",
     "name": "대한예수교장로회 세계참빛교회",
     "alternateName": "세계 참빛 교회",
-    "url": "https://kkijus97.github.io/world-true-light-church/",
-    "image": "https://kkijus97.github.io/world-true-light-church/hero-church.jpg",
-    "logo": "https://kkijus97.github.io/world-true-light-church/logo-header.png",
+    "url": "https://worldchambit.github.io/",
+    "image": "https://worldchambit.github.io/hero-church.jpg",
+    "logo": "https://worldchambit.github.io/logo-header.png",
     "telephone": "+82-2-453-2764",
     "foundingDate": "2005-11-27",
     "address": {
@@ -597,6 +597,36 @@
     }
 
     .activity-excerpt {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    /* Empty state (활동 글이 없을 때) */
+    .activity-empty {
+      grid-column: 1 / -1;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 44px 24px;
+      text-align: center;
+      box-shadow: none;
+    }
+
+    .activity-empty-icon {
+      font-size: 20px;
+      color: var(--accent);
+      margin-bottom: 10px;
+      letter-spacing: 0.2em;
+    }
+
+    .activity-empty-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      margin-bottom: 5px;
+      line-height: 1.5;
+    }
+
+    .activity-empty-text {
       font-size: 13.5px;
       color: var(--text-muted);
     }
@@ -1236,35 +1266,8 @@
       bulletin: BULLETINS.map(b => ({ title: b.title, date: b.date }))
     };
 
-    const INITIAL_POSTS = [
-      {
-        id: "p1",
-        category: "예배·모임",
-        date: "2026.12.13",
-        title: "대강절 둘째 주일 온 세대 예배",
-        excerpt: "말씀을 나누고 예배 후 따뜻한 차와 교제를 나눈 은혜로운 주일",
-        body: "대강절 둘째 주일을 맞아 온 성도가 함께 모여 예배드렸습니다.\n\n예배 후에는 소그룹별로 모여 한 주간 기도제목을 나누는 따뜻한 교제 시간을 가졌습니다.",
-        gradient: "linear-gradient(135deg, #253447 0%, #4b617d 100%)"
-      },
-      {
-        id: "p2",
-        category: "봉사·나눔",
-        date: "2026.12.06",
-        title: "이웃과 함께하는 따뜻한 겨울 나눔",
-        excerpt: "지역 이웃들과 작은 섬김과 마음을 나눈 토요일 오전",
-        body: "성도님들이 정성껏 준비한 겨울나기 꾸러미를 이웃 가정에 전달했습니다.\n\n작은 손길이지만 따뜻한 빛이 전해지기를 함께 기도했습니다.",
-        gradient: "linear-gradient(135deg, #8c6a2b 0%, #c89b3c 100%)"
-      },
-      {
-        id: "p3",
-        category: "다음세대",
-        date: "2026.11.29",
-        title: "주일학교 성탄 발표회 연습",
-        excerpt: "아이들의 찬양과 웃음 소리가 본당을 가득 채운 시간",
-        body: "다가오는 성탄 주일을 기대하며 주일학교 친구들이 기쁜 마음으로 찬양과 율동을 연습했습니다.",
-        gradient: "linear-gradient(135deg, #2f5a4f 0%, #4e8073 100%)"
-      }
-    ];
+    // 주간 교회 활동 글: 실제 교회 소식이 들어오면 아래 배열에 추가합니다.
+    const INITIAL_POSTS = [];
 
     let activeBoard = "news";
     let currentFilter = "all";
@@ -1375,18 +1378,49 @@
       return card;
     }
 
+    const EMPTY_POSTS_MSG = "등록된 주간 교회 활동이 아직 없습니다.";
+    const EMPTY_POSTS_SUB = "곧 교회 소식으로 찾아뵐게요.";
+    const EMPTY_FILTER_MSG = "이 분류의 교회 활동이 아직 없습니다.";
+    const EMPTY_FILTER_SUB = "다른 분류를 눌러 보시거나, 곧 올라올 소식을 기다려 주세요.";
+
+    function createEmptyState(title, sub) {
+      const box = document.createElement("div");
+      box.className = "activity-empty";
+      box.innerHTML = `
+        <div class="activity-empty-icon">✦ ✦ ✦</div>
+        <p class="activity-empty-title">${escapeHtml(title)}</p>
+        <p class="activity-empty-text">${escapeHtml(sub)}</p>
+      `;
+      return box;
+    }
+
     function renderPosts() {
+      const allPosts = getAllPosts();
+
       const homeGrid = document.getElementById("homeActivityGrid");
       if (homeGrid) {
         homeGrid.innerHTML = "";
-        getAllPosts().slice(0, 3).forEach(post => {
-          homeGrid.appendChild(createPostCard(post));
-        });
+        if (allPosts.length === 0) {
+          homeGrid.appendChild(createEmptyState(EMPTY_POSTS_MSG, EMPTY_POSTS_SUB));
+        } else {
+          allPosts.slice(0, 3).forEach(post => {
+            homeGrid.appendChild(createPostCard(post));
+          });
+        }
       }
 
       const grid = document.getElementById("activityGrid");
-      const posts = getAllPosts().filter(p => currentFilter === "all" || p.category === currentFilter);
+      const posts = allPosts.filter(p => currentFilter === "all" || p.category === currentFilter);
       grid.innerHTML = "";
+
+      if (posts.length === 0) {
+        if (allPosts.length === 0) {
+          grid.appendChild(createEmptyState(EMPTY_POSTS_MSG, EMPTY_POSTS_SUB));
+        } else {
+          grid.appendChild(createEmptyState(EMPTY_FILTER_MSG, EMPTY_FILTER_SUB));
+        }
+        return;
+      }
 
       posts.forEach(post => {
         grid.appendChild(createPostCard(post));

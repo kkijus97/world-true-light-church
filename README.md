@@ -1,7 +1,10 @@
 # 대한예수교장로회 세계참빛교회 홈페이지
 
 서울 광진구 용마산로 174 SK아파트상가 2층 201호에 있는 세계 참빛 교회의 공식 홈페이지입니다.
-GitHub Pages로 공개됩니다: <https://kkijus97.github.io/world-true-light-church/>
+GitHub Pages로 공개됩니다: <https://worldchambit.github.io/>
+
+- 저장소: `worldchambit/worldchambit.github.io` (단체 계정 WorldChambit)
+- 주소: <https://worldchambit.github.io/>
 
 ## 구성
 
@@ -17,10 +20,11 @@ GitHub Pages로 공개됩니다: <https://kkijus97.github.io/world-true-light-ch
 
 `index.html` 안의 `const INITIAL_POSTS = [ ... ]` 목록 맨 앞에 글을 하나 추가하면
 홈 화면 '주간 교회 활동'과 활동 페이지에 최신 글이 먼저 나옵니다.
+지금은 목록이 비어 있어 두 곳 모두 "등록된 주간 교회 활동이 아직 없습니다" 안내가 표시됩니다.
 
 ```js
 {
-  id: "p4",
+  id: "p1",
   category: "예배·모임",              // 예배·모임 / 봉사·나눔 / 다음세대
   date: "2026.12.20",
   title: "글 제목",
